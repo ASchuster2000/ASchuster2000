@@ -6,7 +6,7 @@
 
 * 🚀 After my PhD, I wish to continue using and developing digital tools for motion analysis, and I would like to deploy **On field** analyses.
 
-* Others: I am passionate about **fitness** and 🥊 **combat sports**. In my spare time, I also enjoy developing websites, such as the one for my research team :[ComBO team](https://team.inria.fr/combo/).
+* Others: I am passionate about **fitness** and 🥊 **combat sports**. In my spare time, I also enjoy developing websites, such as the one for my research team : [ComBO](https://team.inria.fr/combo/).
 
 ---
 ### 🔗 Connect with me

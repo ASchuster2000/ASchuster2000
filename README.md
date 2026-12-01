@@ -2,7 +2,7 @@
 
 * 🏃‍♂️ I am particularly interested in **musculoskeletal biomechanics**. I use digital tools such as **[CusToM](https://github.com/anmuller/CusToM)** to quantify key movement parameters from motion capture files.
 
-* 🎓 I have a **PhD in Biomechanics** at the **École Normale Supérieure de Rennes**|**INRIA [ComBO team](https://team.inria.fr/combo/)** entitled: *"Musculoskeletal modeling of the infantryman: towards an analysis of physical activity during missions for the optimization of equipment and loading"*.
+* 🎓On 26 November 2026, I defended my **PhD in Biomechanics** at the **École Normale Supérieure de Rennes**|**INRIA [ComBO team](https://team.inria.fr/combo/)** entitled: *"Musculoskeletal modeling of the infantryman: towards an analysis of physical activity during missions for the optimization of equipment and loading"*.
 
 * 🚀 After my PhD, I wish to continue using and developing digital tools for motion analysis, and I would like to deploy **On field** analyses. I would also welcome any opportunity to develop projects at the crossroads of ergonomics, biomechanics and human–system interaction, whether in defence or in other application domains.
   
